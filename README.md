@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Phearun Po — Software Engineering and AI">
+  <img src="./banner-christmas-2026.png" width="100%" alt="Christmas 2026 banner for Phearun Po — Software Engineering and AI">
 </p>
 
 <h1 align="center">Hi, I'm Phearun Po</h1>

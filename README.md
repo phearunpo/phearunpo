@@ -10,14 +10,17 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=00B8D9&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=40&amp;lines=Learn.+Design.+Build.;Evaluate.+Improve.+Repeat." alt="Learn. Design. Build. Evaluate. Improve. Repeat.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=F5D78E&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=40&amp;lines=Learn.+Design.+Build.;Evaluate.+Improve.+Repeat.">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=8A5A16&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=40&amp;lines=Learn.+Design.+Build.;Evaluate.+Improve.+Repeat." alt="Learn. Design. Build. Evaluate. Improve. Repeat.">
+  </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/phearunpo">
-    <img src="https://img.shields.io/badge/GitHub-%40phearunpo-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub profile: @phearunpo">
+    <img src="https://img.shields.io/badge/GitHub-%40phearunpo-8A5A16?style=flat-square&amp;logo=github&amp;logoColor=F5D78E&amp;labelColor=30291C" alt="GitHub profile: @phearunpo">
   </a>
-  <img src="https://img.shields.io/badge/Based_in-Cambodia-00B8D9?style=flat-square" alt="Based in Cambodia">
+  <img src="https://img.shields.io/badge/Based_in-Cambodia-8A5A16?style=flat-square&amp;labelColor=30291C" alt="Based in Cambodia">
 </p>
 
 ---
@@ -57,8 +60,8 @@ learn → design → build → evaluate → improve
 <p align="center">
   <a href="https://github.com/phearunpo?tab=repositories">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=phearunpo&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=00B8D9&amp;icon_color=00B8D9">
-      <img src="https://github-readme-stats.vercel.app/api?username=phearunpo&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;title_color=007D96&amp;icon_color=007D96" alt="Phearun Po's GitHub statistics" width="480">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=phearunpo&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=F5D78E&amp;icon_color=F5D78E&amp;ring_color=F5D78E&amp;text_color=F2EBDD&amp;bg_color=0D1117">
+      <img src="https://github-readme-stats.vercel.app/api?username=phearunpo&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;title_color=8A5A16&amp;icon_color=8A5A16&amp;ring_color=8A5A16&amp;text_color=403A2F&amp;bg_color=FFFBF2" alt="Phearun Po's GitHub statistics" width="480">
     </picture>
   </a>
 </p>
@@ -66,8 +69,8 @@ learn → design → build → evaluate → improve
 <p align="center">
   <a href="https://github.com/phearunpo">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=phearunpo&amp;theme=github_dark&amp;hide_border=true">
-      <img src="https://streak-stats.demolab.com/?user=phearunpo&amp;theme=default&amp;hide_border=true" alt="Phearun Po's GitHub contribution streak" width="480">
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=phearunpo&amp;theme=github_dark&amp;hide_border=true&amp;background=0D1117&amp;stroke=403A2F&amp;ring=F5D78E&amp;fire=F5D78E&amp;currStreakLabel=F5D78E&amp;sideLabels=F2EBDD&amp;currStreakNum=F2EBDD&amp;sideNums=F2EBDD&amp;dates=B8AF9F">
+      <img src="https://streak-stats.demolab.com/?user=phearunpo&amp;theme=default&amp;hide_border=true&amp;background=FFFBF2&amp;stroke=E3D5B8&amp;ring=8A5A16&amp;fire=8A5A16&amp;currStreakLabel=8A5A16&amp;sideLabels=403A2F&amp;currStreakNum=403A2F&amp;sideNums=403A2F&amp;dates=6E6250" alt="Phearun Po's GitHub contribution streak" width="480">
     </picture>
   </a>
 </p>

@@ -1,0 +1,11 @@
+Generated with the built-in image_gen tool.
+Edit target: the previous version of banner.png in Git history.
+
+Use case: precise-object-edit.
+Asset type: GitHub profile README banner.
+Input image 1 is the EDIT TARGET: the existing Phearun Po banner. Redesign this banner into a cleaner, more readable version while retaining its dark cyberpunk identity, near-black navy background, cyan and vivid pink accents, and very large name.
+Format: one finished flat raster banner, landscape 3:1 aspect ratio, ideally 2160 x 720 pixels. Fill the canvas edge to edge, no mockup or surrounding page.
+Composition: generous negative space; left-aligned name and subtitle occupy roughly the left 70%, with comfortable 6% outer padding. A small restrained geometric PP monogram occupies the right side, approximately 15–17% of the total width, aligned with the main name. Balanced, precise, editorial typography with subtle futuristic character.
+Text verbatim, only these elements: 'PHEARUN PO' as the largest bold slightly oblique sans-serif headline, PHEARUN in clean near-white and PO in vivid pink. Below it, 'Software Engineering · AI' in a much larger and clearer subtitle than the reference, straight sans-serif, near-white/light silver, approximately 64–72 pixels tall on the 2160-pixel-wide canvas. The subtitle must be readable when the entire banner is displayed at 375 pixels wide. The monogram consists of exactly the initials 'PP', geometric but recognizable.
+Background: almost solid deep navy/black with a very faint sparse grid and only two or three subdued circuit traces near the outer edges. Restrained cyan and pink glow, crisp letter edges; the typography is the primary focal point. The PP mark can have a cyan outline and a small pink accent; no heavy glow or surrounding HUD circles.
+Remove entirely: the mask/helmet, DEVELOPER PROFILE ONLINE label, all technology badges/chips, all other text, thick borders, corner brackets, hazard bars and dense decorative circuit details. Do not add slogans, icons, characters, web page UI, watermark, gradients inside the white text, extra initials or extra words. Preserve the spelling PHEARUN PO exactly. This is a polished professional software/AI student profile with the reference's cyan/pink character, not an esports graphic.

@@ -35,6 +35,26 @@ I follow a simple approach to learning and engineering:
 learn → design → build → evaluate → improve
 ```
 
+## Featured projects
+
+### [Khmer OCR Document Management](https://github.com/phearunpo/Khmer-OCR-Document-Management-)
+
+Organize Khmer-language documents, extract Khmer and English text from PDF and image scans, and export recognized tables as CSV.
+
+**Built with:** React · Laravel · Python · Tesseract
+
+### [Data Structure Visualizer](https://github.com/phearunpo/data-structure-visualizer)
+
+Explore stack and queue operations and watch bubble sort through an interactive browser-based visualizer.
+
+**Built with:** JavaScript · HTML · CSS
+
+### [Student Attendance Tracker](https://github.com/phearunpo/student-attendance-tracker)
+
+Record weekly student attendance in a desktop app, with Present, Permission, Late, and Absent statuses saved to CSV files.
+
+**Built with:** Python · Tkinter · CSV
+
 ## Technology stack
 
 | Area | Technologies |

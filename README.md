@@ -96,8 +96,3 @@ Record weekly student attendance in a desktop app, with Present, Permission, Lat
 </p>
 
 ---
-
-<p align="center">
-  <a href="https://github.com/phearunpo?tab=repositories"><strong>Explore my repositories →</strong></a><br>
-  <sub>Learning by building. Improving through iteration.</sub>
-</p>
